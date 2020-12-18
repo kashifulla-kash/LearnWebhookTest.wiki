@@ -2,4 +2,4 @@ Welcome to the LearnWebhookTest wiki!
 
 this repository is to test Webhooks and Azure functions
 
-Wiki
+Wiki -> Webhooks -> Azure Funcs
